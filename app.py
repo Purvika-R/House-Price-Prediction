@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-model=joblib.load('xgb_model.jb')
+model=joblib.load('xgb_model.pkl')
 st.title("House Price Prediction")
 st.write("Enter the details of the house to predict its price:")
 
